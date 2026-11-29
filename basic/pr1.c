@@ -10,7 +10,6 @@ void main()
     printf("City    : surat\n");
     printf("State   : Gujarat\n");
     printf("Country : India\n");
-    printf("Course  : Software Development\n");
-
+    printf("Course  : Software Development\n");
     
 }
