@@ -2,7 +2,7 @@
 
 void main()
 {
-	// 4. wap tp print odd no . from n t0 1 using while loop.
+	// 5. wap tp print odd no . from n t0 1 using while loop.
 	
 	int n;
 	printf("Enter n :");
