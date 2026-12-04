@@ -1,8 +1,7 @@
 #include<stdio.h>
 void main()
 {
-	
-//5.Look at this series: 53, 53, 40, 40, 27, 27, ..
+	//6.Look at this series: 21, 9, 21, 11, 21, 13, 21, ..
 
 
 	int i=21;
