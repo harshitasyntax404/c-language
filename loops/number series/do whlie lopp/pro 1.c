@@ -1,24 +1,18 @@
 #include<stdio.h>
 void main()
 {
-	//2.wap Look at this series: 7, 10, 8, 11, 9, 12, ...
+	//1.Look at this series: 2, 1, (1/2), (1/4), ... 
 	
-	int i=7;
+	int i=2;
 	
-	int j=10;
-	int sum=1;
-	
-	int n;
-	printf("enter n:");
-	scanf("%d",&n);
+	printf("2 1 ");
 	
 	do
 	{
-		printf("%d %d ",i  ,j);
-		i++;
-		j++;
-		sum++;
+		printf("1/(%d)",i);
+		i = i*2;
+		
 	}
-	while(sum <= n);
+		while(i<=7)';
 }
 	
