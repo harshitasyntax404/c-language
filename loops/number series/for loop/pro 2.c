@@ -1,26 +1,18 @@
 #include<stdio.h>
 void main()
 {
-	// 1.Look at this series: 2, 1, (1/2), (1/4), ... What number should come next?
-	int n=5;
-	int i;
-	int first = 2 ;
-	int second =1;
+	//2.Look at this series: 7, 10, 8, 11, 9, 12, ...
 	
+	int i=7;
+	int n;
+	printf("enter n:");
+	scanf("%d",&n);
 	
-	printf("%d ",first);
-	
-	
-	for(i=2; i<=n; i++)
+	for(i; (n>=i); i++)
 	{
-		if(second==1)
+		printf("%d ",i);
 		
-			printf("1");
-		
-		else
-			printf("1/%d", second);
-		
-		second = second * 2;	
 	}
 	
 }
+	

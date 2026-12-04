@@ -1,22 +1,18 @@
 #include<stdio.h>
 void main()
 {
-	// ** Fibbonachie Series
-	int n=9;
-	int i;
-	int first = 0;
-	int second =1;
-	int sum = first + second;
+	//1.Look at this series: 2, 1, (1/2), (1/4), ... 
 	
-	printf("%d ",first);
-	printf("%d ",second);
+	int i=2;
 	
-	for(i=1; i<=n; i++)
+	printf("2 1 ");
+	
+	for(i; (i<=7); i =i*2)
 	{
-		printf("%d ",sum);
-		first = second;
-		second = sum;
-		sum = first + second;
+		printf("1/(%d)",i);
+		
+		
 	}
-	
+		
 }
+	
