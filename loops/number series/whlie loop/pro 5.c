@@ -15,7 +15,7 @@ void main()
 	while(sum <= n)
 	{
 		printf("%d %d ",i  ,i);
-		i = i- 13;
+		i = i- 14;
 		i++;
 		sum++;
 	}
