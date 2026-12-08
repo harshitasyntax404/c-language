@@ -6,19 +6,14 @@ void main()
  //Deigit Additon
 {
 	int num;
-	int frist;
-	int last;
-	int sum;
-	
-	printf("Enter n: ");
+	printf("Enter num: ");
 	scanf("%d",&num);
 	
-	last = num%10;
+	int last = num%10;
 	
-	while(num>=10)
+	while(num>9)
 	{
-		num = num / 10;
-		
+		num = num / 10;	
 	}
 	
 	frist = num;
