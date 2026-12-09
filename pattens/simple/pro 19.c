@@ -1,0 +1,16 @@
+#include<stdio.h>
+void main()
+{
+	int i, j;
+	int k =1;
+	
+	for(j=1; j<=5; j++)
+	{
+		for(i=1; i<=j; i++)
+		{
+			printf("%d ",k);
+			k++;
+		}
+		printf("\n");
+	}
+}
