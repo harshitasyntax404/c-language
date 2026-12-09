@@ -11,7 +11,7 @@ void main()
 	
 	for(j=5; j>=1; j--)//1<5
 	{
-		for(i=1; i<=j; i++)//1=1, 
+		for(i=j; i<=5; i++)//1=1, 
 		{
 			printf("%d ",j);
 		}
