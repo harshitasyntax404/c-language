@@ -8,14 +8,16 @@ void main()
 	//41 42 43 44
 	//41 42 43 44 45
 	
-	int  j ,i;
-	
-	for(i=1; i<=5; i++)
+	int i, j;
+
+	for(i=41; i<=45; i++)
 	{
-		for(j=1; j<=i; j++)
+		for(j=41; j<=i; j++)
 		{
 			printf("%d ",j);
 		}
 		printf("\n");
 	}
+	
 }
+
