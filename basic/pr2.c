@@ -11,9 +11,9 @@ void main()
     printf("A : *      * \n");
     printf("A : * * * * * \n");
     printf("A : *       * \n");
-    printf("A : *       * \n\n");
+    printf("A : *       * \n\n")
 
-    
+        
     printf("B : * * * *  \n");
     printf("B : *       * \n");
     printf("B : * * * *  \n");
