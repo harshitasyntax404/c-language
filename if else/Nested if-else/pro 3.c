@@ -11,7 +11,6 @@ void main()
 	//  ,  , c\d;
 
 
-
 	printf("Enter num for a :");
 	scanf("%d",&a);
 	
