@@ -4,8 +4,6 @@
 void main()
 {
     
-
-    
     printf("A :    *   \n");
     printf("A :  *    *  \n");
     printf("A : *      * \n");
