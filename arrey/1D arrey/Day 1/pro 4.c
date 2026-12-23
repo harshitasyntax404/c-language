@@ -10,7 +10,7 @@ int main()
     scanf("%d", &n);
 
     int a[n] ;
-	int sum=0, average;        
+	      
 
     for(i = 0; i < n; i++)
     {
