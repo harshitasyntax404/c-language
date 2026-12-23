@@ -3,17 +3,19 @@ void main()
 {
 	//wap to search an element from an array.   
 	
-	
-	int a[10]= {1,24,45,57,2,7,86,546,56,78};
 	int n;
+	printf("enter size of Arrey :");
+	scanf("%d ",&n);
+	int a[n]
+	int p;
 	int i, j=0;
 	
 	printf("Enter an element to find from an array :");
-	scanf("%d",&n);
+	scanf("%d",&p);
 	
 	for(i=0; i<10; i++)
 	{
-		if(a[i]==n)
+		if(a[i]==p)
 		{
 			printf("Element is available on %d position :",i);
 			j=1;
