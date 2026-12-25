@@ -27,12 +27,20 @@ void main()
 	{
 		for(j=0; j<n; j++)
 		{
-		 	printf("%d ",a[i][j]);
-			
+		 	printf("%d ",a[i][j]);		
 		}
 		printf("\n");
-	}	
+	}
+	int Rnum;
+	int sum=0;	
+	printf("Enter row number :");
+	scanf("%d",&Rnum);
 	
+	if(i==Rnum)
+	{
+		printf("Elements of row :",Rnum);
+		sum= sum +Rnum;
+	}
 
 
 }
