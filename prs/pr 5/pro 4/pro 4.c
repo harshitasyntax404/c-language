@@ -3,21 +3,19 @@
 void main()
 {
 	// 4. sum of Elements in row & column of 2d array.
-	int r;
+	int n;
 	printf("Enter the array's size: ");
-	scanf("%d",&r);
+	scanf("%d",&n);
 	
-	int c;
-	printf("Enter the array's size: ");
-	scanf("%d",&c);
+
 	
-	int a[r][c];
+	int a[n][n];
 	
 	int i,j;
 	
-	for(i=0; i<r; i++)
+	for(i=0; i<n; i++)
 	{
-		for(j=0; j<c; j++)
+		for(j=0; j<n; j++)
 		{
 			printf("a[%d][%d]:",i,j);
 			scanf("%d",&a[i][j]);
@@ -25,11 +23,11 @@ void main()
 	}
 	printf("\n");
 	
-	for(i=0; i<r; i++)
+	for(i=0; i<n; i++)
 	{
-		for(j=0; j<c; j++)
+		for(j=0; j<n; j++)
 		{
-		
+		 	printf("%d ",a[i][j]);
 			
 		}
 		printf("\n");
