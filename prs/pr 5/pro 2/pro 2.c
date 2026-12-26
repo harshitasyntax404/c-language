@@ -1,5 +1,4 @@
 #include<stdio.h>
-
 void main()
 {
 	// 2. largest elements in 2D  array
