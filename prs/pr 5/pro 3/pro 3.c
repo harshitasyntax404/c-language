@@ -20,7 +20,7 @@ void main()
 		for(j=0; j<c; j++)
 		{
 			printf("a[%d][%d]:",i,j);
-			scanf("%d",&a[i][j]);
+			scanf("%d",&a[j][i]);
 		}
 	}
 	printf("\n");
