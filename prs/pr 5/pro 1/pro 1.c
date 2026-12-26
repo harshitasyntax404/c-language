@@ -1,5 +1,4 @@
 #include<stdio.h>
-
 void main()
 {
 	// 1. Negative elements in 1D  array
