@@ -1,5 +1,4 @@
-#include<stdio.h>
-
+#include<stdio.h>
 int main()
 {
 	//1.WAP to get & print 1D array of N elements.
