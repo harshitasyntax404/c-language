@@ -1,7 +1,7 @@
 #include<stdio.h>
 void main()
 {
-    // akil - yes
+
     int i;
     int isNumeric = 0;
     char str[10];
