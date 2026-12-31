@@ -14,23 +14,22 @@ void main()
 	printf("Frequency of each letter:\n");
 	
 	
-    for (i = 0; i < n; i++)
+    for (i=0; i<n; i++)
 	{
         length = 1;
 
-        for (j = 0; j < i; j++) 
+        for (j=0; j<i; j++) 
 		{
-            if (str[j] == str[i]) 
+            if (str[j]==str[i]) 
 			{
-                length = 0;
+                length=0;
             }
         }
-
-        if (length == 1) 
+        if (length==1) 
 		{
-            for (j = i + 1; j < n; j++) 
+            for(j=i+1; j<n; j++) 
 			{
-                if (str[j] == str[i]) 
+                if(str[j]==str[i]) 
 				{
                     length++;
                 }
